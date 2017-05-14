@@ -6,17 +6,17 @@
 
 * Below given are the steps to do the basic setup for starting web dev project ---
 
-1 git clone https://github.com/jannunzi/web-dev-template.git
-2 cd web-dev-template
-3 npm install
-4 mongod
-5 node server.js
-6 browse to localhost:3000
+1. git clone https://github.com/jannunzi/web-dev-template.git
+2. cd web-dev-template
+3. npm install
+4. mongod
+5. node server.js
+6. browse to localhost:3000
 
 * Links to Root Heroku Server, Project and Assignments -
 
-1 Heroku Server : https://vashisht-gautam-webdev.herokuapp.com/
+1. Heroku Server : https://vashisht-gautam-webdev.herokuapp.com/
 
-2 Project: https://vashisht-gautam-webdev.herokuapp.com/project/index.html
+2. Project: https://vashisht-gautam-webdev.herokuapp.com/project/index.html
 
-3 Assignments: https://vashisht-gautam-webdev.herokuapp.com/assignment/index.html
+3. Assignments: https://vashisht-gautam-webdev.herokuapp.com/assignment/index.html
