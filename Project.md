@@ -1,3 +1,5 @@
+*** Project 1 ***
+
 Project Name: Movie Review
 
 Project Description and Proposed Solution: It will be a website where users can inquire about movie reviews, star cast and other details that would be available from API. User can also add the movies to the list and can keep it there for others to review. I found an API of ‘TMDB’, it will provide me the list of movies and various details about it. User can search the movies in the theaters near them, can find the best movies of the year, movies with best and worst reviews.  
