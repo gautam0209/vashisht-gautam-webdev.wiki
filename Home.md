@@ -20,3 +20,35 @@
 2. Project: https://vashisht-gautam-webdev.herokuapp.com/project/index.html
 
 3. Assignments: https://vashisht-gautam-webdev.herokuapp.com/assignment/index.html
+
+
+***** Start Of Assignment 2 ******
+
+--- Project Idea
+
+** Project Name: Movie Review
+
+** Project Description: It will be a website where users can inquire about movie reviews, star cast and other details that 
+   would be available from API. User can also add the movies to the list and can keep it there for others to review. I 
+   found an API of ‘TMDB’, it will provide me the list of movies and various details about it.
+
+** Potential Users: 
+-- User1 -> User will rate and review the movie given on it and search for the other details about movies.
+-- User2 -> User will add the movies to the website for users to review it.
+There will be one admin.
+
+** Domain Object:
+1.	Movie 
+2.	Review
+
+** Use Cases:
+1.	User will rate and review the movie given on it and search for the other details about movies.
+2.	User will add the movies to the website for users to review it.
+
+** Links to Root Heroku Server and Assignments -
+
+1. Heroku Server : https://vashisht-gautam-webdev.herokuapp.com/assignment/graduate/user/login.html
+
+2. Project: https://vashisht-gautam-webdev.herokuapp.com/project/index.html
+
+3. Assignment2 on Github: https://github.com/gautam0209/vashisht-gautam-webdev/tree/master/public/assignment/graduate
