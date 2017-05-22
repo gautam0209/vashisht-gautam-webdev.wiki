@@ -26,7 +26,7 @@
 
 ** Links to Root Heroku Server and Assignments -
 
-1. Heroku Server : https://vashisht-gautam-webdev.herokuapp.com/assignment/graduate/user/login.html
+1. Heroku Server : https://vashisht-gautam-webdev.herokuapp.com/index.html
 
 2. Project: https://vashisht-gautam-webdev.herokuapp.com/project/index.html
 
