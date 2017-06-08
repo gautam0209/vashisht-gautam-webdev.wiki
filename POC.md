@@ -15,6 +15,7 @@ On index page : There are two links - 1. To search movie by name. 2. To list cur
 For 2nd point,
 - Click on 2nd point, it will redirect to other page and will list all the currently running movies.
 - Then, click on any movie name and it will redirect to other page which will list its details including the reviews.
+(For ex- It is showing 3 reviews for Wonder Woman movie)
 
 For 1st point,
 - Click on 1st point, it will redirect to other page and will open the search bar. Type the name of movie you want to search and it will list all the movies on same page.
