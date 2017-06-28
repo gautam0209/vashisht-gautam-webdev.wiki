@@ -100,3 +100,18 @@ Use cases of Expert -
  1. In sign up page, user has to raise the request for expert and will continue as fan till the admin will approve its request.
  2. Expert can post the reviews and it will get displayed with start on the top of fan reviews.
  3. Expert can do all the fan roles except that it can't follow any one.
+
+
+28th June 2017
+--------------
+
+--> Project and home page are running on heroku.
+
+Users created - 
+1. alice/alice -> Alice is expert. He has posted review on The Mummy movie. bob is following alice.
+2. bob/bob -> Bob is fan. He has also posted one review on movie Interstallar movie. He is following alice.
+3. charlie/charlie -> Charlie is also expert. He has posted review on The Mummy movie. No one is following him.
+4. gautam.vash0209/default -> this user is fan and created using Goggle Auth login. Default password for user is 'default'.
+
+There are few movies in their MyMovies section as watchList and Favorites.
+-----------------------------------------------------------------------------
