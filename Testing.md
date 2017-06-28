@@ -114,4 +114,3 @@ Users created -
 4. gautam.vash0209/default -> this user is fan and created using Goggle Auth login. Default password for user is 'default'.
 
 There are few movies in their MyMovies section as watchList and Favorites.
------------------------------------------------------------------------------
